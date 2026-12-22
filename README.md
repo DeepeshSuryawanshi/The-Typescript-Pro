@@ -4,13 +4,13 @@
 
 ## Overview
 
-Welcome to the Javascript Pro repository! 
-This project is a comprehensive collection of JavaScript functions, data types, and inner functions, exploring their usage and providing examples to help developers enhance their understanding of JavaScript and TypeScript concepts.
+Welcome to the Typescript Pro repository! 
+This project is a comprehensive collection of Typescript functions, data types, and inner functions, exploring their usage and providing examples to help developers enhance their understanding of Typescript and TypeScript concepts.
 
 ## Auther
 Deepesh suryavanshi
 - **linkdin**: [Deepesh suryavanshi](https://www.linkedin.com/in/deepesh-suryavanshi/)
-- **Twitter**: [Deepesh Dev](https://x.com/DeepeshSinghDev)
+- **Twitter**: [Deepesh Suryawanshi](https://x.com/deepeshdotai)
 - **Instagram:** [@deepeshs.ai](https://www.instagram.com/deepeshs.ai/)
 - **Blog**: [Bloger.cm](http://deepeshdeveloper.blogspot.com/)
 
@@ -32,3 +32,5 @@ Deepesh suryavanshi
 
    ```bash
    git clone [https://github.com/](https://github.com/DeepeshSuryavanshi/The-JavaScript-Pro.git
+
+2. importent code run only using the bun not the node-ts
